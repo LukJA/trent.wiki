@@ -1,8 +1,15 @@
 # Dashboarding solutions (potential frontends)
 These are all python packages and 'do the frontend' for you to varying degrees.
-* [Streamlit](https://www.streamlit.io/) - lots of default widgets for text, panels, looks good, not very customisable
-* [Panel](https://panel.holoviz.org/) - c
-* [Voila](https://voila.readthedocs.io/en/stable/)
+
+## [Streamlit](https://www.streamlit.io/)
+* Lots of default widgets for text, panels, loading bars etc.
+* Looks good with builtin sidebar
+* Plays nicely with matplotlib (and not much else!)
+* Not very customisable if we want to do something niche
+
+# [Panel](https://panel.holoviz.org/)
+
+# [Voila](https://voila.readthedocs.io/en/stable/)
 
 Salary Calculator: 
 https://www.payscale.com/salary-calculator
