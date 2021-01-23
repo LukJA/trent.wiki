@@ -14,7 +14,8 @@ These are all python packages and 'do the frontend' for you to varying degrees.
 * Requires more configuration out of the box
 
 ## [Voila](https://voila.readthedocs.io/en/stable/)
-*
+* Allows you to run jupyter notebooks
+
 Salary Calculator: 
 https://www.payscale.com/salary-calculator
 
