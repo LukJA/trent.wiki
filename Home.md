@@ -15,6 +15,8 @@ input:
 - Set goals or checkpoints - saving levels - different saving areas - investment
 - Only input basic data and what you want to achieve
 - we want to do the hard maths
+- use existing salary progression data to generate expected salary
+- existing models? some way of input jobtype -> output salary 
 
 Notes:
 - Life checkpoints? Kids, pension etc.
