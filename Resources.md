@@ -7,10 +7,14 @@ These are all python packages and 'do the frontend' for you to varying degrees.
 * Plays nicely with matplotlib (and not much else!)
 * Not very customisable if we want to do something niche
 
-# [Panel](https://panel.holoviz.org/)
+## [Panel](https://panel.holoviz.org/)
+* Very customisable with some builtin widgets
+* Layout easy to customise
+* Plays nicely with pretty much all graphing software (matplotlib, vega, altair, plotly)
+* Requires more configuration out of the box
 
-# [Voila](https://voila.readthedocs.io/en/stable/)
-
+## [Voila](https://voila.readthedocs.io/en/stable/)
+*
 Salary Calculator: 
 https://www.payscale.com/salary-calculator
 
